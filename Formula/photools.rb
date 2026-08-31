@@ -9,17 +9,17 @@ class Photools < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/vincentchyu/photools/releases/download/v0.0.3/photools-darwin-arm64"
-      sha256 "33c489af21f06894cf73de14d504b02bdccab3c857cc0bb3f3a55c1d66bb923e"
+      sha256 "5a5a68145413c9f2737aa4f553d095659cc2e7cadc22bd8e9ad26c1166e73a7e"
     else
       url "https://github.com/vincentchyu/photools/releases/download/v0.0.3/photools-darwin-amd64"
-      sha256 "dc07ee5b65b5b573ad659b4c9d69511b9e19f5cfacf9aee878167e5d2b2c97a5"
+      sha256 "e2d7185b4acc93fac4d119c2b0c3e9fb0670c47689ed9b97b12ee3d8450c9f38"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/vincentchyu/photools/releases/download/v0.0.3/photools-linux-amd64"
-      sha256 "ea673689a69c1fc6087bbdc4f85b65c5d77647976fb68cc5924f9bf82886ec45"
+      sha256 "466c74d3bcdb1969a3af0d3f338aaef4026a38ba89642449939fa5707639cf2c"
     end
   end
 
@@ -33,9 +33,7 @@ class Photools < Formula
     end
 
     # 生成并安装 Zsh, Bash, Fish 全功能中文 Shell 自动补全脚本
-    (bash_completion/"photools").write Utils.safe_popen_read(bin/"photools", "completion", "bash")
-    (zsh_completion/"_photools").write Utils.safe_popen_read(bin/"photools", "completion", "zsh")
-    (fish_completion/"photools.fish").write Utils.safe_popen_read(bin/"photools", "completion", "fish")
+    generate_completions_from_executable(bin/"photools", "completion")
   end
 
   def caveats
