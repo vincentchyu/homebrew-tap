@@ -32,6 +32,8 @@ class Photools < Formula
       bin.install "photools-linux-amd64" => "photools"
     end
 
+    chmod 0555, bin/"photools"
+
     # 生成并安装 Zsh, Bash, Fish 全功能中文 Shell 自动补全脚本
     generate_completions_from_executable(bin/"photools", "completion")
   end
