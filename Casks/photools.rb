@@ -1,6 +1,6 @@
 cask "photools" do
   version "0.0.3"
-  sha256 "ca4b95ca92f8c955d9a82bbd185d2dfc89b0ffdbcb3d5ac106b7b59fd35a87c2"
+  sha256 "e73e33cf11b6ded0b78c43a57e3bc990d17b10a88c651f4d631f69893a7fe809"
 
   url "https://github.com/vincentchyu/photools/releases/download/v0.0.3/photools-macOS.dmg"
   name "photools"

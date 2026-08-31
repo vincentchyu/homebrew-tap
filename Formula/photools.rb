@@ -9,17 +9,17 @@ class Photools < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/vincentchyu/photools/releases/download/v0.0.3/photools-darwin-arm64"
-      sha256 "a92dd876ea56a9b5fa02ffbfb91fba706a8b6634a3d32b1a48e0d1a0cb6124a5"
+      sha256 "33c489af21f06894cf73de14d504b02bdccab3c857cc0bb3f3a55c1d66bb923e"
     else
       url "https://github.com/vincentchyu/photools/releases/download/v0.0.3/photools-darwin-amd64"
-      sha256 "544ad0c6856ec6199b70902ba686b642cebc5a91812c8c5fca0e6c8e0f73a786"
+      sha256 "dc07ee5b65b5b573ad659b4c9d69511b9e19f5cfacf9aee878167e5d2b2c97a5"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/vincentchyu/photools/releases/download/v0.0.3/photools-linux-amd64"
-      sha256 "60ed1eb8c73b3f47e5d3b6a8de32bf6f42b3fc0fa622899727179c3e3b61ab82"
+      sha256 "ea673689a69c1fc6087bbdc4f85b65c5d77647976fb68cc5924f9bf82886ec45"
     end
   end
 
