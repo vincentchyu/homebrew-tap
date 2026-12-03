@@ -34,7 +34,7 @@ class Locmock < Formula
         locmock reset
 
       如需安装完整 macOS 图形桌面客户端，请运行：
-        brew install --cask --no-quarantine vincentchyu/tap/locmock
+        brew install --cask vincentchyu/tap/locmock
     EOS
   end
 
