@@ -6,10 +6,10 @@ class Locmock < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/vincentchyu/locmock/releases/download/v#{version}/locmock-darwin-arm64"
-      sha256 "4157ce2ecba951612d3d0edcd52e24b20ecf800fbd9c25f0e0a9aa57f81e9507"
+      sha256 "f75c7ee9cc18921c86c456b6147b53c917374b1cee24e0df464842edb450d935"
     else
       url "https://github.com/vincentchyu/locmock/releases/download/v#{version}/locmock-darwin-amd64"
-      sha256 "3282992511d0492aa0a7ad0e6c02ad2100d3d149cae6e940726e3b90bff58cc1"
+      sha256 "8f0b520a6093c8ef3ca894fde22f2fb76e448d81bc740ea9a31dbcec6ae7429b"
     end
   end
 
