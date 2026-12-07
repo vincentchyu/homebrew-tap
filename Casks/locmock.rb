@@ -1,6 +1,6 @@
 cask "locmock" do
-  version "0.1.0"
-  sha256 "bdcbaaa907d842ef3b6ecf888c81db76ccbc2c96f69d07016b4d8131a3bd1d77"
+  version "0.1.1"
+  sha256 "7d0b0c8418026a5a3278e1d2e41246b84a07d511e38637d510cf337282bf6940"
 
   url "https://github.com/vincentchyu/locmock/releases/download/v#{version}/LocMock-macOS-v#{version}.dmg"
   name "LocMock"

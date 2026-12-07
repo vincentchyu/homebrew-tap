@@ -1,15 +1,15 @@
 class Locmock < Formula
   desc "Jailbreak-free iOS USB location simulation CLI for macOS"
   homepage "https://github.com/vincentchyu/locmock"
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/vincentchyu/locmock/releases/download/v#{version}/locmock-darwin-arm64"
-      sha256 "f75c7ee9cc18921c86c456b6147b53c917374b1cee24e0df464842edb450d935"
+      sha256 "b966fe7adfd9436b572eb253a6f1a8a1a61f7834bb5858d556d616dfd5b6e115"
     else
       url "https://github.com/vincentchyu/locmock/releases/download/v#{version}/locmock-darwin-amd64"
-      sha256 "8f0b520a6093c8ef3ca894fde22f2fb76e448d81bc740ea9a31dbcec6ae7429b"
+      sha256 "96fc8b10a91697281beb3e5e7bde78b82338bfdd16e812b1979f75b5dc183fb5"
     end
   end
 
