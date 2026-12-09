@@ -11,10 +11,10 @@ cask "motitouch" do
 
   app "MotiTouch.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/MotiTouch.app"],
-                   must_succeed: false
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-dr", "com.apple.quarantine", '#{appdir}/MotiTouch.app'],
+        must_succeed: false
   end
 
   zap trash: [
