@@ -1,6 +1,6 @@
 cask "soniclens-bridge" do
-  version "1.0.1"
-  sha256 "9179c21c901e2c16e964da1c911c76d7b636a2d279246fdec56654d4d1a3a74a"
+  version "1.1.0"
+  sha256 "b7ca89ad6723dfbc5fe4129c482729e83830f8da99ad2f828237a3553a97d51d"
 
   url "https://github.com/vincentchyu/sonic-lens/releases/download/v#{version}/SoniclensBridge-macOS-v#{version}.dmg"
   name "Soniclens Bridge"
