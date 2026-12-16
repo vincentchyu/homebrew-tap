@@ -1,6 +1,6 @@
 cask "motitouch" do
-  version "0.3.0"
-  sha256 "af6fe2c9c8445770d3e1cc648a0eb153ca01e7c0d01e5562571e32cb2b1b1a66"
+  version "0.4.0"
+  sha256 "3fbf2fd500780ec83813811750723dd1a45619c5284483d2756b5da906e6f3da"
 
   url "https://github.com/vincentchyu/motitouch/releases/download/v#{version}/MotiTouch-macOS-v#{version}.dmg"
   name "MotiTouch"
